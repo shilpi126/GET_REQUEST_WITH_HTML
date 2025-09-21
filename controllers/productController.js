@@ -1,10 +1,12 @@
 const path = require("path")
 
-const getAllProducts = (req,res)=>{
+const productForm = (req,res)=>{
     res.sendFile(path.join(__dirname,"../view/product.html"))
 }
 
 
+
+
 module.exports ={
-    getAllProducts
+    productForm
 }
