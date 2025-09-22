@@ -7,10 +7,13 @@
 </head>
 <body>
     <h1>Add a New Product</h1>
-    <form>
+
+    <form onsubmit="onSubmitHandler(event)">
         <label for="product">Product Name:</label>
         <input type="text" id="product" name="productName"/>
-        <button type="sumnit">Add product</button>
+        <button type="submit">Add product</button>
     </form>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.11.0/axios.min.js" referrerpolicy="no-referrer"></script>
+    <script src="/js/product.js"></script>
 </body>
 </html>
